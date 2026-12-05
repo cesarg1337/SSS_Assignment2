@@ -11,5 +11,4 @@ Assumptions are:
 # Installation
 We only need to install the interface for connecting Python to PostGreSQL.
 Run:
-python3 -m venv venv; source venv/bin/activate; python3 -m pip install 'psycopg[binary]'
-
+python3 -m venv venv; source venv/bin/activate; python3 -m pip install -r requirements.txt
