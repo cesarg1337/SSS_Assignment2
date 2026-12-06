@@ -301,9 +301,9 @@ if __name__ == "__main__":
         
         # Write to file: first gotta convert to 
         with open(output_file, "w") as ofile:
-            json.dump(convert_patterns(vulnerable_patterns), ofile)
+            json.dump(convert_patterns(vulnerable_patterns), ofile, indent=4)
 
-        print(f"[*] Wrote all recorded vulnerable patterns to {ofile}.")
+        print(f"[*] Wrote all recorded vulnerable patterns to {output_file}.")
 
         
         
