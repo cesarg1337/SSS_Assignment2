@@ -1,0 +1,3194 @@
+{
+    "0": {
+        "language": "Python",
+        "pattern": "jenv_opt = jinja_env_options if jinja_env_options else {}",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2015-6938",
+                "hash": "35f32dd2da804d108a3a3585b69ec3295b2677ed",
+                "repo_url": "https://github.com/jupyter/notebook",
+                "file_change_id": "57461199814563"
+            },
+            {
+                "cve_id": "CVE-2015-6938",
+                "hash": "3ab41641cf6fce3860c73d5cf4645aa12e1e5892",
+                "repo_url": "https://github.com/ipython/ipython",
+                "file_change_id": "197481032370516"
+            },
+            {
+                "cve_id": "CVE-2015-6938",
+                "hash": "dd9876381f0ef09873d8c5f6f2063269172331e3",
+                "repo_url": "https://github.com/jupyter/notebook",
+                "file_change_id": "15054325290006"
+            }
+        ]
+    },
+    "1": {
+        "language": "HTML",
+        "pattern": "\"homepage\"            => spec.homepage,",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2018-1000078",
+                "hash": "66a28b9275551384fdab45f3591a82d6b59952cb",
+                "repo_url": "https://github.com/rubygems/rubygems",
+                "file_change_id": "198835767189299"
+            },
+            {
+                "cve_id": "CVE-2018-1000078",
+                "hash": "0b06b48ab4432237ce5fc1bef47f2c6bcf7843f7",
+                "repo_url": "https://github.com/jruby/jruby",
+                "file_change_id": "179721216111300"
+            }
+        ]
+    },
+    "2": {
+        "language": "PHP",
+        "pattern": "return $this->jsonError($exception);",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "90653215519592"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "33980602958562"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "234295431241810"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "190310849242145"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "270637477756587"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "237537656907564"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "194777535249288"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "144735362797614"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "263379676529469"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "228290939538208"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "50175528180671"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "20321315716499"
+            }
+        ]
+    },
+    "3": {
+        "language": "PHP",
+        "pattern": "$message = $exception->getMessage();\n'message' => $message . ' (' . $code . ')',\n'success' => false\npublic function jsonError(Exception $exception) {",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "265453828654426"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "82458201221916"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "152432074419256"
+            }
+        ]
+    },
+    "4": {
+        "language": "PHP",
+        "pattern": "$status = Http::STATUS_INTERNAL_SERVER_ERROR;\n'message' => $exceptionMessage  . ' (' . $status . ')',\n// Default status code when something breaks",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "201941568205523"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "30211552567931"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "134878857824443"
+            }
+        ]
+    },
+    "5": {
+        "language": "PHP",
+        "pattern": "'message' => $exceptionMessage . ' (' . $status . ')',",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "8899034992838"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "46285717855308"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "126041220568515"
+            }
+        ]
+    },
+    "6": {
+        "language": "PHP",
+        "pattern": "$coreServiceMessage = 'Broken core';\n$errorServiceMessage = 'Broken service';\n$httpError = $this->getMockForTrait('\\OCA\\Gallery\\Controller\\HttpError');\n$notFoundEnvMessage = 'Not found in env';\n$notFoundServiceMessage = 'Not found in service';\n$response = $httpError->jsonError($exception);\n$this->assertEquals(\n['message' => $message . ' (' . $status . ')', 'success' => false], $response->getData()",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "256616904614215"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "dc4887f1afcc0cf304f4a0694075c9364298ad8a",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "90182503209049"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "4331393008371"
+            }
+        ]
+    },
+    "7": {
+        "language": "JavaScript",
+        "pattern": "message += '<p>' + errorMessage + '</p>';",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "b3b3772fb9bec61ba10d357bef42b676fa474eee",
+                "repo_url": "https://github.com/owncloud/gallery",
+                "file_change_id": "133568862554098"
+            },
+            {
+                "cve_id": "CVE-2016-9466",
+                "hash": "f9ef505c1d60c9041e251682e0f6b3daad952d58",
+                "repo_url": "https://github.com/nextcloud/gallery",
+                "file_change_id": "151570070325327"
+            }
+        ]
+    },
+    "8": {
+        "language": "PHP",
+        "pattern": "->raw('\\Shopware\\Core\\Framework\\Feature::callSilentIfInactive(\\'' . $this->flag . '\\', function () use(&$context) { ')",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "8504ba7e56e53add6a1d5b9d45015e3d899cd0ac",
+                "repo_url": "https://github.com/shopware/shopware",
+                "file_change_id": "262903614759809"
+            },
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "a784aa1cec0624e36e0ee4d41aeebaed40e0442f",
+                "repo_url": "https://github.com/shopware/core",
+                "file_change_id": "83411917672952"
+            }
+        ]
+    },
+    "9": {
+        "language": "PHP",
+        "pattern": "* @param callable(Context): TReturn $callback\n* @param callable(Context): TReturn $function\npublic function disableInheritance(callable $function)\npublic function enableInheritance(callable $function)\npublic function scope(string $scope, callable $callback)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "8504ba7e56e53add6a1d5b9d45015e3d899cd0ac",
+                "repo_url": "https://github.com/shopware/shopware",
+                "file_change_id": "272529504134925"
+            },
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "a784aa1cec0624e36e0ee4d41aeebaed40e0442f",
+                "repo_url": "https://github.com/shopware/core",
+                "file_change_id": "201155744233561"
+            }
+        ]
+    },
+    "10": {
+        "language": "PHP",
+        "pattern": "$processed[$definition::class] = true;\n$queue[] = ['definition' => $referenceDefinition, 'criteria' => $associationCriteria];\n['definition' => $this->definition, 'criteria' => $topCriteria],\nif (isset($processed[$definition::class])) {",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "a784aa1cec0624e36e0ee4d41aeebaed40e0442f",
+                "repo_url": "https://github.com/shopware/core",
+                "file_change_id": "38533648869860"
+            },
+            {
+                "cve_id": "CVE-2024-42357",
+                "hash": "8504ba7e56e53add6a1d5b9d45015e3d899cd0ac",
+                "repo_url": "https://github.com/shopware/shopware",
+                "file_change_id": "5969434021155"
+            }
+        ]
+    },
+    "11": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "18250935250417"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "104317913139149"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "270126211357397"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "110745729597993"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "198999076586757"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "250693449839124"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "104529208883294"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "35356520005729"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "60415725998877"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "7171726084141"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            }
+        ]
+    },
+    "12": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, 8)\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "104317913139149"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "60415725998877"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "7171726084141"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "110745729597993"
+            }
+        ]
+    },
+    "13": {
+        "language": "Go",
+        "pattern": "return dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "156058446743273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "110041504334543"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "182063366742800"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133097511002695"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "104529208883294"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "188207068229226"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "17118133011273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "128581916087887"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262281654566103"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "65108454552686"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "168439476536239"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133531245907606"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "216831849986155"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "53838952823809"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "261049893708597"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "104317913139149"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "95208388869489"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "110745729597993"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "250693449839124"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "216022609405813"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "227722471948443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "60415725998877"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "35356520005729"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "99820912611292"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "153098263135106"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "194438917620368"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "75309513286068"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "18250935250417"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "271208751725640"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56946587558421"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "267399433056807"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "97005938372255"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "198999076586757"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "156164770378997"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "52064886966067"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "198082622290659"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "106007248108882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "7171726084141"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "257386300412176"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147567944787197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "254088701107586"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "39809544195197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "270432141743823"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "140215298702073"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "270126211357397"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "91089207854142"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "86376331476890"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "46536063881570"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262139557396647"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "182222262963744"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "114554633400441"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "173780055275150"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "210582456557087"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "59702757770032"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "144546444188549"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "27735966261853"
+            }
+        ]
+    },
+    "14": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, 8)\nfunc (src *AuthenticationCleartextPassword) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "104317913139149"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "110745729597993"
+            }
+        ]
+    },
+    "15": {
+        "language": "Go",
+        "pattern": "func (src *CloseComplete) Encode(dst []byte) []byte {\nreturn append(dst, '3', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147401040715197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "243572225107529"
+            }
+        ]
+    },
+    "16": {
+        "language": "Go",
+        "pattern": "dst = pgio.AppendInt32(dst, -1)\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "156058446743273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "110041504334543"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "17118133011273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "128581916087887"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "53838952823809"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "261049893708597"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "95208388869489"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "227722471948443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "99820912611292"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "194438917620368"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "75309513286068"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56946587558421"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "267399433056807"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "156164770378997"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "52064886966067"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "198082622290659"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "106007248108882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "257386300412176"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147567944787197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "254088701107586"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "39809544195197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "114554633400441"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "173780055275150"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "59702757770032"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            }
+        ]
+    },
+    "17": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'C')\ndst = pgio.AppendInt32(dst, -1)\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            }
+        ]
+    },
+    "18": {
+        "language": "Go",
+        "pattern": "pgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "156058446743273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "110041504334543"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133097511002695"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "17118133011273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "128581916087887"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "53838952823809"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "261049893708597"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "95208388869489"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "227722471948443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "99820912611292"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "194438917620368"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "75309513286068"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56946587558421"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "267399433056807"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "156164770378997"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "52064886966067"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "198082622290659"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "106007248108882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "257386300412176"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "254088701107586"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147567944787197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "39809544195197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "114554633400441"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "173780055275150"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "210582456557087"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "59702757770032"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            }
+        ]
+    },
+    "19": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'C')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *CommandComplete) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            }
+        ]
+    },
+    "20": {
+        "language": "Go",
+        "pattern": "pgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "110041504334543"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "156058446743273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133097511002695"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "188207068229226"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "17118133011273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "128581916087887"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "53838952823809"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "261049893708597"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "95208388869489"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "227722471948443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "99820912611292"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "194438917620368"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56946587558421"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "75309513286068"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "267399433056807"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "156164770378997"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "253878965213559"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "52064886966067"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "198082622290659"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "235099080293020"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "106007248108882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "257386300412176"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "254088701107586"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147567944787197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "39809544195197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "114554633400441"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "173780055275150"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "210582456557087"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "59702757770032"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "144546444188549"
+            }
+        ]
+    },
+    "21": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'W')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *CopyBothResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "147567944787197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "95208388869489"
+            }
+        ]
+    },
+    "22": {
+        "language": "Go",
+        "pattern": "dstBytes = dstResp.Encode(dstBytes)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "44016941554628"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "23454766596008"
+            }
+        ]
+    },
+    "23": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'd')\ndst = pgio.AppendInt32(dst, int32(4+len(src.Data)))\nfunc (src *CopyData) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "140215298702073"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "65108454552686"
+            }
+        ]
+    },
+    "24": {
+        "language": "Go",
+        "pattern": "dst = pgio.AppendInt32(dst, int32(4+len(src.Data)))\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "168439476536239"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262139557396647"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "140215298702073"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "65108454552686"
+            }
+        ]
+    },
+    "25": {
+        "language": "Go",
+        "pattern": "func (src *PortalSuspended) Encode(dst []byte) []byte {\nreturn append(dst, 's', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "208532313021294"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "203303445011124"
+            }
+        ]
+    },
+    "26": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'Q')\ndst = pgio.AppendInt32(dst, int32(4+len(src.String)+1))\nfunc (src *Query) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "153098263135106"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "182063366742800"
+            }
+        ]
+    },
+    "27": {
+        "language": "Go",
+        "pattern": "func (src *ReadyForQuery) Encode(dst []byte) []byte {\nreturn append(dst, 'Z', 0, 0, 0, 5, src.TxStatus)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "61469792795968"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "172326210101830"
+            }
+        ]
+    },
+    "28": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, -1)\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            }
+        ]
+    },
+    "29": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *AuthenticationSASLFinal) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "123876885567211"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "201803925248078"
+            }
+        ]
+    },
+    "30": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, 4)\nfunc (a *AuthenticationGSS) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "35356520005729"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "250693449839124"
+            }
+        ]
+    },
+    "31": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, int32(len(a.Data))+8)\nfunc (a *AuthenticationGSSContinue) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "270126211357397"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "18250935250417"
+            }
+        ]
+    },
+    "32": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, 12)\nfunc (src *AuthenticationMD5Password) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "198999076586757"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "104529208883294"
+            }
+        ]
+    },
+    "33": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, 8)\nfunc (src *AuthenticationOk) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "60415725998877"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "7171726084141"
+            }
+        ]
+    },
+    "34": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *AuthenticationSASL) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "48631687068320"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "130041165555419"
+            }
+        ]
+    },
+    "35": {
+        "language": "Go",
+        "pattern": "func (src *BindComplete) Encode(dst []byte) []byte {\nreturn append(dst, '2', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "137053009549053"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "159924931307434"
+            }
+        ]
+    },
+    "36": {
+        "language": "Go",
+        "pattern": "func (src *CancelRequest) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133531245907606"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "182222262963744"
+            }
+        ]
+    },
+    "37": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'C')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *Close) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "242886910458799"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "273074036202572"
+            }
+        ]
+    },
+    "38": {
+        "language": "Go",
+        "pattern": "Encode(dst []byte) []byte",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "217567969178672"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "159137031027247"
+            }
+        ]
+    },
+    "39": {
+        "language": "Go",
+        "pattern": "func (src *CopyDone) Encode(dst []byte) []byte {\nreturn append(dst, 'c', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "103859356785774"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "192502252293660"
+            }
+        ]
+    },
+    "40": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'f')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *CopyFail) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "261049893708597"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "128581916087887"
+            }
+        ]
+    },
+    "41": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'G')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *CopyInResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "254088701107586"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "173780055275150"
+            }
+        ]
+    },
+    "42": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'H')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *CopyOutResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "53838952823809"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "75309513286068"
+            }
+        ]
+    },
+    "43": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'D')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *DataRow) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            }
+        ]
+    },
+    "44": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'D')\ndst = pgio.AppendInt32(dst, -1)\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "254287498163739"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "223008315882322"
+            }
+        ]
+    },
+    "45": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'D')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *Describe) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "202856137909436"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "245483350909569"
+            }
+        ]
+    },
+    "46": {
+        "language": "Go",
+        "pattern": "func (src *Flush) Encode(dst []byte) []byte {\nreturn append(dst, 'H', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "136381879987861"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "277236636390036"
+            }
+        ]
+    },
+    "47": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'F')\ndst = pgio.AppendUint32(dst, 0) // Unknown length, set it at the end\nfunc (src *FunctionCall) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "133097511002695"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "210582456557087"
+            }
+        ]
+    },
+    "48": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'V')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *FunctionCallResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "17118133011273"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "106007248108882"
+            }
+        ]
+    },
+    "49": {
+        "language": "Go",
+        "pattern": "encoded := src.Encode([]byte{})\nerr := dst.Decode(encoded[5:])",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "135954948834005"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "63031039140447"
+            }
+        ]
+    },
+    "50": {
+        "language": "Go",
+        "pattern": "func (src *GSSEncRequest) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "27735966261853"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "216022609405813"
+            }
+        ]
+    },
+    "51": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'S')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *ParameterStatus) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "114554633400441"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "156164770378997"
+            }
+        ]
+    },
+    "52": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'P')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *Parse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "198082622290659"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "257386300412176"
+            }
+        ]
+    },
+    "53": {
+        "language": "Go",
+        "pattern": "func (src *ParseComplete) Encode(dst []byte) []byte {\nreturn append(dst, '1', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "157040548953981"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "171088401834956"
+            }
+        ]
+    },
+    "54": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'p')\ndst = pgio.AppendInt32(dst, int32(4+len(src.Password)+1))\nfunc (src *PasswordMessage) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "46536063881570"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "86376331476890"
+            }
+        ]
+    },
+    "55": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'p')\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "168439476536239"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262139557396647"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "91089207854142"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "86376331476890"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262281654566103"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "46536063881570"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            }
+        ]
+    },
+    "56": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'R')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *AuthenticationSASLContinue) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "220339183097882"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "83376658569909"
+            }
+        ]
+    },
+    "57": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'K')\ndst = pgio.AppendUint32(dst, 12)\nfunc (src *BackendKeyData) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "97005938372255"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "271208751725640"
+            }
+        ]
+    },
+    "58": {
+        "language": "Go",
+        "pattern": "dst := []byte{}\ndst = want.Encode(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "124753401737125"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "204646471927274"
+            }
+        ]
+    },
+    "59": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'B')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *Bind) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "39809544195197"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "110041504334543"
+            }
+        ]
+    },
+    "60": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'p')\ndst = pgio.AppendInt32(dst, int32(4+len(g.Data)))\nfunc (g *GSSResponse) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262281654566103"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "91089207854142"
+            }
+        ]
+    },
+    "61": {
+        "language": "Go",
+        "pattern": "func (src *EmptyQueryResponse) Encode(dst []byte) []byte {\nreturn append(dst, 'I', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "26456702146196"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "133393654809274"
+            }
+        ]
+    },
+    "62": {
+        "language": "Go",
+        "pattern": "\"encoding/binary\"\nbinary.BigEndian.PutUint32(buf.Bytes()[1:5], uint32(buf.Len()-1))\nbuf := &bytes.Buffer{}\nbuf.Write(bigEndian.Uint32(0))\nbuf.WriteByte('C')\nbuf.WriteByte('D')\nbuf.WriteByte('F')\nbuf.WriteByte('H')\nbuf.WriteByte('L')\nbuf.WriteByte('M')\nbuf.WriteByte('P')\nbuf.WriteByte('R')\nbuf.WriteByte('S')\nbuf.WriteByte('V')\nbuf.WriteByte('W')\nbuf.WriteByte('c')\nbuf.WriteByte('d')\nbuf.WriteByte('n')\nbuf.WriteByte('p')\nbuf.WriteByte('q')\nbuf.WriteByte('s')\nbuf.WriteByte('t')\nbuf.WriteByte(0)\nbuf.WriteByte(k)\nbuf.WriteByte(typeByte)\nbuf.WriteString(src.Code)\nbuf.WriteString(src.ColumnName)\nbuf.WriteString(src.ConstraintName)\nbuf.WriteString(src.DataTypeName)\nbuf.WriteString(src.Detail)\nbuf.WriteString(src.File)\nbuf.WriteString(src.Hint)\nbuf.WriteString(src.InternalQuery)\nbuf.WriteString(src.Message)\nbuf.WriteString(src.Routine)\nbuf.WriteString(src.SchemaName)\nbuf.WriteString(src.Severity)\nbuf.WriteString(src.SeverityUnlocalized)\nbuf.WriteString(src.TableName)\nbuf.WriteString(src.Where)\nbuf.WriteString(strconv.Itoa(int(src.InternalPosition)))\nbuf.WriteString(strconv.Itoa(int(src.Line)))\nbuf.WriteString(strconv.Itoa(int(src.Position)))\nbuf.WriteString(v)\nfunc (src *ErrorResponse) Encode(dst []byte) []byte {\nfunc (src *ErrorResponse) marshalBinary(typeByte byte) []byte {\nreturn append(dst, src.marshalBinary('E')...)\nreturn buf.Bytes()\nvar bigEndian BigEndianBuf",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "202100094949487"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56140059738264"
+            }
+        ]
+    },
+    "63": {
+        "language": "Go",
+        "pattern": "buf := (&pgproto3.AuthenticationOk{}).Encode(nil)\nbuf := (&pgproto3.RowDescription{Fields: []pgproto3.FieldDescription{\nbuf = (&pgproto3.CommandComplete{CommandTag: []byte(\"SELECT 1\")}).Encode(buf)\nbuf = (&pgproto3.DataRow{Values: [][]byte{response}}).Encode(buf)\nbuf = (&pgproto3.ReadyForQuery{TxStatus: 'I'}).Encode(buf)\n}}).Encode(nil)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "73560578215032"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "199616904135826"
+            }
+        ]
+    },
+    "64": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'E')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *Execute) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "267399433056807"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "194438917620368"
+            }
+        ]
+    },
+    "65": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'T')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *RowDescription) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "52064886966067"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "59702757770032"
+            }
+        ]
+    },
+    "66": {
+        "language": "Go",
+        "pattern": "func (src *NoData) Encode(dst []byte) []byte {\nreturn append(dst, 'n', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "95905742493972"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "59827134260877"
+            }
+        ]
+    },
+    "67": {
+        "language": "Go",
+        "pattern": "func (src *NoticeResponse) Encode(dst []byte) []byte {\nreturn append(dst, (*ErrorResponse)(src).marshalBinary('N')...)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "79175915552443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "118691843137025"
+            }
+        ]
+    },
+    "68": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'A')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *NotificationResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "99820912611292"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "56946587558421"
+            }
+        ]
+    },
+    "69": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 't')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *ParameterDescription) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "227722471948443"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "156058446743273"
+            }
+        ]
+    },
+    "70": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'p')\ndst = pgio.AppendInt32(dst, -1)\nfunc (src *SASLInitialResponse) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst\nsp := len(dst)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "219012149971451"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "11415659577689"
+            }
+        ]
+    },
+    "71": {
+        "language": "Go",
+        "pattern": "dst = append(dst, 'p')\ndst = pgio.AppendInt32(dst, int32(4+len(src.Data)))\nfunc (src *SASLResponse) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "262139557396647"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "168439476536239"
+            }
+        ]
+    },
+    "72": {
+        "language": "Go",
+        "pattern": "func (src *SSLRequest) Encode(dst []byte) []byte {\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "216831849986155"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "270432141743823"
+            }
+        ]
+    },
+    "73": {
+        "language": "Go",
+        "pattern": "func (src *StartupMessage) Encode(dst []byte) []byte {\npgio.SetInt32(dst[sp:], int32(len(dst[sp:])))\nreturn dst",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "144546444188549"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "188207068229226"
+            }
+        ]
+    },
+    "74": {
+        "language": "Go",
+        "pattern": "func (src *Sync) Encode(dst []byte) []byte {\nreturn append(dst, 'S', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "226487352097536"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "53581617107976"
+            }
+        ]
+    },
+    "75": {
+        "language": "Go",
+        "pattern": "func (src *Terminate) Encode(dst []byte) []byte {\nreturn append(dst, 'X', 0, 0, 0, 4)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "adbb38f298c76e283ffc7c7a3f571036fea47fd4",
+                "repo_url": "https://github.com/jackc/pgx",
+                "file_change_id": "272726267716554"
+            },
+            {
+                "cve_id": "CVE-2024-27304",
+                "hash": "945c2126f6db8f3bea7eeebe307c01fe92bca007",
+                "repo_url": "https://github.com/jackc/pgproto3",
+                "file_change_id": "88338500509074"
+            }
+        ]
+    },
+    "76": {
+        "language": "PHP",
+        "pattern": "$filter = $this->gridRenderFilter(['filter' => $this->getSanitizer()->getParam('filter', $filter)]);",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "b8d25fe6cb0232b645c3850afdc2499b0e46c1e6",
+                "repo_url": "https://github.com/dasgarner/xibo-cms",
+                "file_change_id": "271917656373753"
+            },
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "87e0a26b0c06e349561a6becdc00f3bb01259736",
+                "repo_url": "https://github.com/xibosignage/xibo-cms",
+                "file_change_id": "43934860110950"
+            }
+        ]
+    },
+    "77": {
+        "language": "PHP",
+        "pattern": "$filter = str_replace($this->blackList, '', $filter);\n$select .= str_replace($this->blackList, '', htmlspecialchars_decode($column->formula, ENT_QUOTES)) . ' AS `' . $column->heading . '`,';\n/** @var array Blacklist for SQL */\nprivate $blackList = array(';', 'INSERT', 'UPDATE', 'SELECT', 'DELETE', 'TRUNCATE', 'TABLE', 'FROM', 'WHERE');",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "87e0a26b0c06e349561a6becdc00f3bb01259736",
+                "repo_url": "https://github.com/xibosignage/xibo-cms",
+                "file_change_id": "157777558443473"
+            },
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "b8d25fe6cb0232b645c3850afdc2499b0e46c1e6",
+                "repo_url": "https://github.com/dasgarner/xibo-cms",
+                "file_change_id": "56547716147008"
+            }
+        ]
+    },
+    "78": {
+        "language": "PHP",
+        "pattern": "$select .= str_replace($this->blackList, '', htmlspecialchars_decode($column->formula, ENT_QUOTES)) . ' AS `' . $column->heading . '`,';\n/** @var array Blacklist for SQL */\nprivate $blackList = array(';', 'INSERT', 'UPDATE', 'SELECT', 'DELETE', 'TRUNCATE', 'TABLE', 'FROM', 'WHERE');",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "ed213cb4f42d4f50cf8012e01e95bb70127fc6a4",
+                "repo_url": "https://github.com/xibosignage/xibo-cms",
+                "file_change_id": "12536228372928"
+            },
+            {
+                "cve_id": "CVE-2026-31952",
+                "hash": "b8d25fe6cb0232b645c3850afdc2499b0e46c1e6",
+                "repo_url": "https://github.com/dasgarner/xibo-cms",
+                "file_change_id": "56547716147008"
+            }
+        ]
+    },
+    "79": {
+        "language": "Objective-C",
+        "pattern": "*q++=' ';",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2019-13304",
+                "hash": "bfa3b9610c83227894c92b0d312ad327fceb6241",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "149253060671242"
+            },
+            {
+                "cve_id": "CVE-2019-13304",
+                "hash": "7689875ef64f34141e7292f6945efdf0530b4a5e",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "5878997435324"
+            }
+        ]
+    },
+    "80": {
+        "language": "Objective-C",
+        "pattern": "(void) strncpy((char *) q,buffer,extent);\nif ((q-pixels+extent+2) >= sizeof(pixels))\nq+=extent;",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2019-13305",
+                "hash": "29efd648f38b73a64d73f14cd2019d869a585888",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "69226125666486"
+            },
+            {
+                "cve_id": "CVE-2019-13305",
+                "hash": "5c7fbf9a14fb83c9685ad69d48899f490a37609d",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "251712314588239"
+            }
+        ]
+    },
+    "81": {
+        "language": "Objective-C",
+        "pattern": "if ((q-pixels+extent+1) >= sizeof(pixels))",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2019-13306",
+                "hash": "cb5ec7d98195aa74d5ed299b38eff2a68122f3fa",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "260296603981711"
+            },
+            {
+                "cve_id": "CVE-2019-13306",
+                "hash": "e92040ea6ee2a844ebfd2344174076795a4787bd",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "45000097025778"
+            }
+        ]
+    },
+    "82": {
+        "language": "C++",
+        "pattern": "displacement=1;\nnext_pixel=MagickFalse;",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2019-13308",
+                "hash": "19651f3db63fa1511ed83a348c4c82fa553f8d01",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "110419277017793"
+            },
+            {
+                "cve_id": "CVE-2019-13308",
+                "hash": "61135001a625364e29bdce83832f043eebde7b5a",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "35992803743306"
+            }
+        ]
+    },
+    "83": {
+        "language": "Objective-C",
+        "pattern": "Ai=GetCacheViewVirtualPixels(Ai_view,0,y,\nAr=GetCacheViewVirtualPixels(Ar_view,0,y,\nBi=GetCacheViewVirtualPixels(Bi_view,0,y,\nBr=GetCacheViewVirtualPixels(Br_view,0,y,\nMagickMax(Ai_image->columns,Ci_image->columns),1,exception);\nMagickMax(Ar_image->columns,Cr_image->columns),1,exception);\nMagickMax(Bi_image->columns,Ci_image->columns),1,exception);\nMagickMax(Br_image->columns,Cr_image->columns),1,exception);\nfor (x=0; x < (ssize_t) images->columns; x++)\nfor (y=0; y < (ssize_t) images->rows; y++)\nmagick_number_threads(images,complex_images,images->rows,1L)",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2019-13308",
+                "hash": "61135001a625364e29bdce83832f043eebde7b5a",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "55956643469317"
+            },
+            {
+                "cve_id": "CVE-2019-13308",
+                "hash": "19651f3db63fa1511ed83a348c4c82fa553f8d01",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "226258184234664"
+            }
+        ]
+    },
+    "84": {
+        "language": "C++",
+        "pattern": "extent=4*(samples_per_pixel+1)*TIFFStripSize(tiff);",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2022-3213",
+                "hash": "1aea203eb36409ce6903b9e41fe7cb70030e8750",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "246261166274617"
+            },
+            {
+                "cve_id": "CVE-2022-3213",
+                "hash": "30ccf9a0da1f47161b5935a95be854fe84e6c2a2",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "66519161557110"
+            }
+        ]
+    },
+    "85": {
+        "language": "C++",
+        "pattern": "extent=4*MagickMax(image->columns*(samples_per_pixel+extra_samples)*",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-1906",
+                "hash": "d7a8bdd7bb33cf8e58bc01b4a4f2ea5466f8c6b3",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "118525346923647"
+            },
+            {
+                "cve_id": "CVE-2023-1906",
+                "hash": "e30c693b37c3b41723f1469d1226a2c814ca443d",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "394826407651"
+            }
+        ]
+    },
+    "86": {
+        "language": "C++",
+        "pattern": "extent=MagickMax(rows*TIFFTileRowSize(tiff),TIFFTileSize(tiff));",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2022-1115",
+                "hash": "c8718305f120293d8bf13724f12eed885d830b09",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick",
+                "file_change_id": "155611861356623"
+            },
+            {
+                "cve_id": "CVE-2022-1115",
+                "hash": "1f860f52bd8d58737ad883072203391096b30b51",
+                "repo_url": "https://github.com/ImageMagick/ImageMagick6",
+                "file_change_id": "166816217836964"
+            }
+        ]
+    },
+    "87": {
+        "language": "Rust",
+        "pattern": "#[expected_failure(abort_code = 453, location = std::bcs)]",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "8b681515c0cf435df2a54198a28ab4ef574d202b",
+                "repo_url": "https://github.com/MystenLabs/sui",
+                "file_change_id": "197751305386903"
+            },
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "47a0391c612407fe0b1051ef658a29e35d986963",
+                "repo_url": "https://github.com/aptos-labs/aptos-core",
+                "file_change_id": "171919136453173"
+            }
+        ]
+    },
+    "88": {
+        "language": "Rust",
+        "pattern": "#[expected_failure(abort_code = 0, location = std::event)]",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "47a0391c612407fe0b1051ef658a29e35d986963",
+                "repo_url": "https://github.com/aptos-labs/aptos-core",
+                "file_change_id": "43554225244877"
+            },
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "8b681515c0cf435df2a54198a28ab4ef574d202b",
+                "repo_url": "https://github.com/MystenLabs/sui",
+                "file_change_id": "239267037523511"
+            }
+        ]
+    },
+    "89": {
+        "language": "Rust",
+        "pattern": "// This prevents constructing larger and lager types via struct instantiation.\nSignatureToken::TypeParameter(idx) => Type::TyParam(*idx as usize),\nannotated_node_count: Option<usize>,\nconst MAX_TYPE_INSTANTIATION_NODES: usize = 128;\nconst MAX_TYPE_TO_LAYOUT_NODES: usize = 256;\nconst VALUE_DEPTH_MAX: usize = 128;\ncount: &mut usize,\ndepth: usize,\nfn count_type_nodes(&self, ty: &Type) -> usize {\nlet mut sum_nodes: usize = 1;\nloaded_data::runtime_types::{CachedStructIndex, StructType, Type},\nnode_count: Option<usize>,",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "8b681515c0cf435df2a54198a28ab4ef574d202b",
+                "repo_url": "https://github.com/MystenLabs/sui",
+                "file_change_id": "272408662849904"
+            },
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "47a0391c612407fe0b1051ef658a29e35d986963",
+                "repo_url": "https://github.com/aptos-labs/aptos-core",
+                "file_change_id": "227555498624142"
+            }
+        ]
+    },
+    "90": {
+        "language": "Rust",
+        "pattern": "offsets: [(FunctionDefinitionIndex(8), 3)],\noffsets: [(FunctionDefinitionIndex(9), 4)],\ntask 3 'run'. lines 89-97:",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "47a0391c612407fe0b1051ef658a29e35d986963",
+                "repo_url": "https://github.com/aptos-labs/aptos-core",
+                "file_change_id": "230135875102923"
+            },
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "8b681515c0cf435df2a54198a28ab4ef574d202b",
+                "repo_url": "https://github.com/MystenLabs/sui",
+                "file_change_id": "10165596488956"
+            }
+        ]
+    },
+    "91": {
+        "language": "Rust",
+        "pattern": "F: Fn(usize, usize) -> PartialVMResult<Type> + Copy,\nTyParam(usize),\nfile_format::{AbilitySet, SignatureToken, StructDefinitionIndex, StructTypeParameter},\n|idx, depth| match ty_args.get(idx) {",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "47a0391c612407fe0b1051ef658a29e35d986963",
+                "repo_url": "https://github.com/aptos-labs/aptos-core",
+                "file_change_id": "72645973271281"
+            },
+            {
+                "cve_id": "CVE-2023-36184",
+                "hash": "8b681515c0cf435df2a54198a28ab4ef574d202b",
+                "repo_url": "https://github.com/MystenLabs/sui",
+                "file_change_id": "183578696877698"
+            }
+        ]
+    },
+    "92": {
+        "language": "C",
+        "pattern": "if (*cur == 'b')",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2023-4504",
+                "hash": "262c909ac5b8676d1c221584c5a760e5e83fae66",
+                "repo_url": "https://github.com/OpenPrinting/libppd",
+                "file_change_id": "94415220390417"
+            },
+            {
+                "cve_id": "CVE-2023-4504",
+                "hash": "2431caddb7e6a87f04ac90b5c6366ad268b6ff31",
+                "repo_url": "https://github.com/OpenPrinting/cups",
+                "file_change_id": "279698385958424"
+            }
+        ]
+    },
+    "93": {
+        "language": "C",
+        "pattern": "sprintf(address, \"%s:%s\", url, port);",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2014-4501",
+                "hash": "e1c5050734123973b99d181c45e74b2cbb00272e",
+                "repo_url": "https://github.com/ckolivas/cgminer",
+                "file_change_id": "71899056318010"
+            },
+            {
+                "cve_id": "CVE-2014-4501",
+                "hash": "78cc408369bdbbd440196c93574098d1482efbce",
+                "repo_url": "https://github.com/sgminer-dev/sgminer",
+                "file_change_id": "242983640109079"
+            }
+        ]
+    },
+    "94": {
+        "language": "C",
+        "pattern": "if (!n2size) {",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2014-4502",
+                "hash": "bac5831b355f916e0696b7bbcccfc51c057b729a",
+                "repo_url": "https://github.com/sgminer-dev/sgminer",
+                "file_change_id": "134697518855039"
+            },
+            {
+                "cve_id": "CVE-2014-4502",
+                "hash": "ff7f30129f15f7a2213f8ced0cd65c9a331493d9",
+                "repo_url": "https://github.com/luke-jr/bfgminer",
+                "file_change_id": "51739355270257"
+            },
+            {
+                "cve_id": "CVE-2014-4502",
+                "hash": "e1c5050734123973b99d181c45e74b2cbb00272e",
+                "repo_url": "https://github.com/ckolivas/cgminer",
+                "file_change_id": "71899056318010"
+            }
+        ]
+    },
+    "95": {
+        "language": "C",
+        "pattern": ") {\nreturn 0;\nstruct stat statbuf;\n{\n}",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2015-3150",
+                "hash": "1951e7282043dfe1268d492aea056b554baedb75",
+                "repo_url": "https://github.com/abrt/libreport",
+                "file_change_id": "136099997282239"
+            },
+            {
+                "cve_id": "CVE-2015-3150",
+                "hash": "b7f8bd20b7fb5b72f003ae3fa647c1d75f4218b7",
+                "repo_url": "https://github.com/abrt/abrt",
+                "file_change_id": "29061429891927"
+            }
+        ]
+    },
+    "96": {
+        "language": "C",
+        "pattern": "unsigned long outlen, loid[16];",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2016-6129",
+                "hash": "5eb9743410ce4657e9d54fef26a2ee31a1b5dd09",
+                "repo_url": "https://github.com/libtom/libtomcrypt",
+                "file_change_id": "2108361172699"
+            },
+            {
+                "cve_id": "CVE-2016-6129",
+                "hash": "30d13250c390c4f56adefdcd3b64b7cc672f9fe2",
+                "repo_url": "https://github.com/OP-TEE/optee_os",
+                "file_change_id": "228990591766504"
+            }
+        ]
+    },
+    "97": {
+        "language": "Ruby",
+        "pattern": "\"\\\"#{homepage}\\\" is not a URI\"\nhomepage !~ /\\A[a-z][a-z\\d+.-]*:/i then\nif homepage and not homepage.empty? and\nraise Gem::InvalidSpecificationException,",
+        "occurrences": [
+            {
+                "cve_id": "CVE-2018-1000077",
+                "hash": "feadefc2d351dcb95d6492f5ad17ebca546eb964",
+                "repo_url": "https://github.com/rubygems/rubygems",
+                "file_change_id": "152439001355793"
+            },
+            {
+                "cve_id": "CVE-2018-1000077",
+                "hash": "0b06b48ab4432237ce5fc1bef47f2c6bcf7843f7",
+                "repo_url": "https://github.com/jruby/jruby",
+                "file_change_id": "47776521898896"
+            }
+        ]
+    }
+}
