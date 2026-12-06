@@ -1,0 +1,7 @@
+rules:
+  - id: Possibly fault
+    languages: [c]
+    severity: WARNING
+    message: Found one
+    patterns:
+      - pattern: len = state->head->extra_len - state->length;
