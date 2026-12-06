@@ -10,7 +10,7 @@ gh auth status
 gh auth login
 ```
 
-Get the names of the repositories:
+Get the names of the repositories (make sure to modify the parameters to match!):
 ```bash
 gh api search/repositories -X GET \
   -f q='language:php
@@ -45,10 +45,11 @@ You'll need the semgrep tool:
 uv tool install semgrep
 ```
 
-Ensure that you have the rules for filtering (obtained manually or otherwise) in a \"rules\" folder as yaml files, and validate these rules (assume file name is cweX) before continuing for sanity:
+Ensure that you have the rules for filtering (obtained manually or otherwise) in a \"rules\" folder as yaml files, and validate these rules (assumed file name is cweX) before continuing for sanity:
 ```bash
 uvx semgrep --validate --config rules/cweX.yaml
 ```
+Additionally, it is recommended to try verifying that the rules hit the vulnerable code of this nature and misses on fixed code.
 
 Then following the completing of shallow cloning for all repositories run the semgrep:
 ```bash
