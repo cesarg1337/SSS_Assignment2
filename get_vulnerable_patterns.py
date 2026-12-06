@@ -130,6 +130,136 @@ def filter_query1(conn, all_candidates):
     return resulting_pairs
 
 
+def filter_query2(conn, all_candidates):
+    """filter_query2: Filter for the second set of attributes.
+    Filter on: Matching CWE_ID, programming language, filename. Different: CVE_ID, commit_hash, repo_url.
+    """
+    print("[*] Doing query 2...")
+    print("Matching: [CWE_ID, language, filename]")
+    print("Different: [CVE_ID, commit_hash, repo_url]")
+
+    resulting_pairs = {}
+
+    for cwe_dict in all_candidates:
+        for cwe_id, candidates in cwe_dict.items():
+            for candidate in candidates:
+
+                cand_hash = candidate["hash"]
+
+                files = conn.execute(f"""
+                    SELECT DISTINCT programming_language, filename
+                    FROM public.file_change
+                    WHERE hash = '{cand_hash}'
+                        AND programming_language IS NOT NULL
+                        AND filename IS NOT NULL
+                        AND diff IS NOT NULL
+                        AND diff <> ''
+                        AND num_lines_deleted > 0
+                    """).fetchall()
+
+                # Tuple!!
+                new_candidate = (candidate["cve_id"], candidate["hash"], candidate["repo_url"])
+
+                # For each file create the pair
+                for file in files:
+
+                    attr_key = (cwe_id, file["programming_language"], file["filename"])
+
+                    if attr_key not in resulting_pairs:
+                        resulting_pairs[attr_key] = set()
+
+                    resulting_pairs[attr_key].add(new_candidate)
+
+    return resulting_pairs
+
+
+def get_pairs2(resulting_sets):
+    """get_pairs2: Get the pairs for query2 for the resulting candidates."""
+
+    pairs = []
+
+    for key, commits in resulting_sets.items():
+
+        for commit1, commit2 in combinations(commits, 2):
+            if (commit1[0] != commit2[0] and commit1[1] != commit2[1] and commit1[2] != commit2[2]):
+                pairs.append((key, commit1, commit2))
+
+    return pairs
+
+
+def get_files_diff2(conn, hash, pr, filename):
+    """get_files_diff2: Get the diff in files accordingly for query 2!
+    For hash, pr, filename."""
+    f = conn.execute(f"""
+        SELECT file_change_id, filename, diff
+        FROM public.file_change
+        WHERE hash = '{hash}'
+            AND programming_language = '{pr}'
+            AND filename = '{filename}'
+            AND diff IS NOT NULL
+            AND diff <> ''
+            AND num_lines_deleted > 0
+        """).fetchall()
+
+    return f
+
+
+
+def get_vulnerable_patterns2(pairs, similarity="exact"):
+    """get_vulnerable_patterns2: Get the vulnerable patterns for query 2."""
+    global vulnerable_patterns
+
+    for key, commit1, commit2 in pairs:
+
+        cwe_id, language, filename = key
+
+        cve_id1, hash1, repo1 = commit1
+        cve_id2, hash2, repo2 = commit2
+
+        # Retrieve changed files for both commits
+        files1 = get_files_diff2(conn, hash1, language, filename)
+        files2 = get_files_diff2(conn, hash2, language, filename)
+
+        for file1 in files1:
+            for file2 in files2:
+
+                code1 = extract_removed_code(file1["diff"])
+                code2 = extract_removed_code(file2["diff"])
+
+                if not code1.strip() or not code2.strip():
+                    continue
+
+                if similarity == "exact":
+                    if exact_line_similarity(code1, code2):
+
+                        res_inters = get_intersection(code1, code2)
+                        res_key = (language, res_inters)
+
+                        if res_key not in vulnerable_patterns:
+                            vulnerable_patterns[res_key] = set()
+
+                        vulnerable_patterns[res_key].add((cve_id1, hash1, repo1, file1["file_change_id"]))
+
+                        vulnerable_patterns[res_key].add((cve_id2, hash2, repo2, file2["file_change_id"]))
+
+                elif similarity == "jaccard":
+                    if jaccard_similarity(code1, code2, 0.2):
+
+                        res_inters = get_intersection(code1, code2)
+                        res_key = (language, res_inters)
+
+                        if res_key not in vulnerable_patterns:
+                            vulnerable_patterns[res_key] = set()
+
+                        vulnerable_patterns[res_key].add(
+                            (cve_id1, hash1, repo1, file1["file_change_id"])
+                        )
+
+                        vulnerable_patterns[res_key].add(
+                            (cve_id2, hash2, repo2, file2["file_change_id"])
+                        )
+
+    return vulnerable_patterns
 
 
 def get_files_diff(conn, hash, language):
@@ -293,14 +423,19 @@ if __name__ == "__main__":
         res_query1 = filter_query1(conn, all_candidates)
         
 
+        # Also for query 2!
+        res_query2 = filter_query2(conn, all_candidates)
+
         # Having the result - now finally get the set of all pairs to check 
         pairs_query1 = get_pairs(res_query1)
 
+        pairs_query2 = get_pairs2(res_query2)
 
         # For all pairs: now check the similarity using the helper fct.
         for sim in similarity_measures:
             print(f"[*] Obtaining vulnerable patterns using {sim} similarity.")
             get_vulnerable_patterns(pairs_query1, sim)
+            get_vulnerable_patterns2(pairs_query2, sim)
 
             print("Done.")
 
