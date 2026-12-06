@@ -1,6 +1,6 @@
 """similarity_queries_basic: Contains the initial basic similarity queries for
 SSS assignment 2 on the Morefixes dataset.
-Date of last change: 5/12.
+Date of last change: 6/12.
 Part of SSS Assignment 2."""
 
 # Necessary imports 
@@ -17,10 +17,15 @@ from itertools import combinations
 from load_database import connection
 
 # Similarity measures
-from similarity_measures import exact_line_similarity, jaccard_similarity
+from similarity_measures import exact_line_similarity, jaccard_similarity, get_intersection
 
 from pathlib import Path 
 
+
+
+# The data structure we use to store the actual vulnerable patterns
+# Idea: (<Language>, <Pattern>): {CVE_ID, hash, repo, filename_changed}
+vulnerable_patterns = {}
 
 def load_top_vuln(conn, num_CWEs=10, min_score=100):
     """load_top_vuln: Load all the patches for the top Num_CWEs CWES,
@@ -171,12 +176,17 @@ def get_pairs(resulting_sets):
             if commit1[0] != commit2[0] and commit1[1] != commit2[1]:
                 pairs.append((key, commit1, commit2))
 
+    print(pairs)
+
     return pairs
 
 
-def compare_similarity(pairs):
-    """compare_similarity: Compare the similarity between pairs of commits."""
+def get_vulnerable_patterns(pairs, similarity="exact"):
+    """get_vulnerable_patterns: Return the vulnerable patterns 
+    (global) after using similarity (str): says which similarity measure to use."""
     
+    global vulnerable_patterns
+
     for key, commit1, commit2 in pairs:
 
         cve_id, language = key
@@ -199,35 +209,78 @@ def compare_similarity(pairs):
                 if not code1.strip() or not code2.strip():
                     continue
 
-                # TODO: calculate similarity
                 # FOR NOW: USE SIMILARITY MEASURE 1
                 # (exact_line_similarity)
                 # FROM similarity_measures
-                if exact_line_similarity(code1, code2):
-                    print("*** Similar code snippets found ***")
-                    print(f"Commits: {commit1}, {commit2}")
-                    print(f"* Vulnerable Code Snippet for commit {commit1} (Removed Code)")
-                    print(code1)
-                    print("\n\n")
-                    print(f"* Vulnerable Code Snippet for commit {commit2} (Removed Code)")
-                    print(code2)
+                if similarity == "exact":
+                    if exact_line_similarity(code1, code2):
+                        res_inters = get_intersection(code1, code2)
+                        res_key = (language, res_inters)
+                        if not res_key in vulnerable_patterns.keys():
+                            vulnerable_patterns[res_key] = set()
+
+                        # Add for both commits (if not already there!) the <CVE_ID, commit ID, file_ID>
+                        vulnerable_patterns[res_key].add((cve_id, hash1, repo1, file1["file_change_id"]))
+                        vulnerable_patterns[res_key].add((cve_id, hash2, repo2, file2["file_change_id"]))
+
+
+                elif similarity == "jaccard":
+                    if jaccard_similarity(code1, code2):
+                        res_inters = get_intersection(code1, code2)
+                        res_key = (language, res_inters)
+                        if not res_key in vulnerable_patterns.keys():
+                            vulnerable_patterns[res_key] = set()
+
+                        # Add for both commits (if not already there!) the <CVE_ID, commit ID, file_ID>
+                        vulnerable_patterns[res_key].add((cve_id, hash1, repo1, file1["file_change_id"]))
+                        vulnerable_patterns[res_key].add((cve_id, hash2, repo2, file2["file_change_id"]))
+
+
+    return vulnerable_patterns
 
 
 
+
+def convert_patterns(vulnerable_patterns):
+    """convert_patterns: convert to correct stupid format so we can let 
+    JSON write it to ofile."""
+    converted = {}
+
+    for i, (key, occurrences) in enumerate(vulnerable_patterns.items()):
+
+        language, pattern = key
+
+        converted[i] = {
+            "language": language,
+            "pattern": pattern,
+            "occurrences": [
+                {
+                    "cve_id": cve_id,
+                    "hash": commit_hash,
+                    "repo_url": repo_url,
+                    "file_change_id": file_change_id
+                }
+                for cve_id, commit_hash, repo_url, file_change_id in occurrences
+            ]
+        }
+
+    return converted
 
 if __name__ == "__main__":
     try:
         num_cwes = int(sys.argv[1])
+        similarity_measures = list(sys.argv[2].split(","))
+        output_file = str(sys.argv[3])
 
     except:
-        print(f"Usage: {sys.argv[0]} <number of CWEs to check>")
+        print(f"Usage: {sys.argv[0]} <number of CWEs to check> <similarity measures (csv)> <output file to write to>")
         exit()
 
     # ContextManager - Remember Multimedia Systems?!
     with connection() as conn:
 
         # First get all candidate commits for each CWE-ID
-        all_candidates = load_top_vuln(conn, num_CWEs=1)
+        all_candidates = load_top_vuln(conn, num_CWEs=num_cwes)
 
         # Then filter based on CVE_ID, programming_language being equivalent
         # And hash, repo_url being different.
@@ -239,7 +292,20 @@ if __name__ == "__main__":
         pairs = get_pairs(res)
 
         # For all pairs: now check the similarity using the helper fct.
-        compare_similarity(pairs)
+        for sim in similarity_measures:
+            print(f"[*] Obtaining vulnerable patterns using {sim} similarity.")
+            get_vulnerable_patterns(pairs, sim)
 
+            print("Done.")
+
+        
+        # Write to file: first gotta convert to 
+        with open(output_file, "w") as ofile:
+            json.dump(convert_patterns(vulnerable_patterns), ofile)
+
+        print(f"[*] Wrote all recorded vulnerable patterns to {ofile}.")
+
+        
+        
 
 
