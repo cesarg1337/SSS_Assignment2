@@ -420,7 +420,7 @@ if __name__ == "__main__":
 
             print("Done for query 1.")
 
-            get_vulnerable_patterns(pairs_query2, sim)
+            get_vulnerable_patterns2(pairs_query2, sim)
 
             print("Done for query 2.")
             print("Done.")
