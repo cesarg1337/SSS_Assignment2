@@ -13,7 +13,7 @@ gh auth login
 Get the names of the repositories:
 ```bash
 gh api search/repositories -X GET \
-  -f q='language:python
+  -f q='language:php
         pushed:>2026-06-01
         stars:10..1000
         archived:false
@@ -28,18 +28,29 @@ head -5 repos.txt
 
 Shallow clone the repositories to prepare for search:
 ```bash
-mkdir -p tmp_repos
+mkdir -p cloned_repos
 while IFS= read -r repo; do
-  dest="tmp_repos/${repo//\//_}"
+  dest="cloned_repos/${repo//\//_}"
   [ -d "$dest/.git" ] && continue
-  git clone
-    --depth 1 
-    --single-branch "https://github.com/$repo" "$dest" \
-    2>>clone-errors.log || echo "FAILED $repo" >> clone-failures.txt
+  git clone --depth 1 --single-branch "https://github.com/$repo" "$dest" \
+  2>>clone.log || echo "FAILED $repo" >> clone-failures.txt
 done < repos.txt
+
+du -sh tmp_repos
+ls cloned_repos | wc -l
 ```
 
 You'll need the semgrep tool:
 ```bash
 uv tool install semgrep
+```
+
+Ensure that you have the rules for filtering (obtained manually or otherwise) in a \"rules\" folder as yaml files, and validate these rules (assume file name is cweX) before continuing for sanity:
+```bash
+uvx semgrep --validate --config rules/cweX.yaml
+```
+
+Then following the completing of shallow cloning for all repositories run the semgrep:
+```bash
+uvx semgrep --config rules/cweX.yaml cloned_repos --json -o results.json
 ```
